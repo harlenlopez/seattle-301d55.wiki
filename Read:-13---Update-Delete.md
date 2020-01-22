@@ -1,0 +1,4 @@
+Sending form data
+More specifically, Security. When you send info to the server you are vulnerable, the vulnerability comes from how the server handles this information. When the information makes a request at your server, you need to ensure it is checked and sanitized. Here are three things to keep in mind according to https://developer.mozilla.org/en-US/docs/Learn/Forms/Sending_and_retrieving_form_data. So number one is “Escape potentially dangerous characters”, next is “limit the incoming amount of data” and finally “sandbox uploaded files”. Long story short, take the proper steps to ensure you not compromised. Here are two links that can cover this complex subject better than me.
+https://developer.mozilla.org/en-US/docs/Learn/Server-side/First_steps/Website_security
+https://developer.mozilla.org/en-US/docs/Learn/Server-side 
