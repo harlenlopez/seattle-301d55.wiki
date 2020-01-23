@@ -1,0 +1,1 @@
+Database normalization organizes your database into columns and tables. The reasons you may want to do this is so you can minimize duplicating your data, avoid issues when you modify your data and make your queries simpler. 
